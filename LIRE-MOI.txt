@@ -1,0 +1,6 @@
+SC DESIGN FRANCE — Vœux 2027
+
+Décompressez l’archive et ouvrez index.html pour voir le site.
+Pour mettre à jour GitHub, déposez index.html et le dossier assets complet
+à la racine du dépôt puis validez avec Commit changes.
+Le fichier CNAME reste inchangé.
