@@ -27,7 +27,7 @@ L’ancien fichier `resilience.html` est conservé uniquement pour rediriger aut
 - Les couleurs, polices, dimensions et mises en page se modifient dans `assets/css/styles.css`.
 - Le menu commun, le pied de page, le menu mobile et le formulaire se modifient dans `assets/js/main.js`.
 
-Le formulaire de contact ouvre le logiciel de messagerie de l’utilisateur avec tous les champs préremplis à destination de `fabrice.imbrosciano@free.fr`. L’utilisateur doit ensuite confirmer l’envoi dans sa messagerie.
+Le formulaire de contact ouvre le logiciel de messagerie de l’utilisateur avec tous les champs préremplis à destination de `schassint@sc-design.art`. L’utilisateur doit ensuite confirmer l’envoi dans sa messagerie.
 
 ## Mise en ligne
 
